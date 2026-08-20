@@ -1,0 +1,6 @@
+{
+  "name": "MIBA Interior Social Studio",
+  "description": "Automated interior architecture social media studio with AI slogan generation, multi-platform 1-click resizing, and branding overlays.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
